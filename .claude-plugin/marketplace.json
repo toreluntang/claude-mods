@@ -1,0 +1,11 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "toreluntang" },
+  "plugins": [
+    {
+      "name": "session-tree",
+      "source": "./claude-branch-list",
+      "description": "/list-branch: this project's Claude Code sessions as a parent/child branch tree; Enter resumes one"
+    }
+  ]
+}

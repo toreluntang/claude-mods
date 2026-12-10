@@ -1,0 +1,1 @@
+{ "name": "session-tree", "version": "0.1.0", "description": "/list-branch: this project's sessions as a parent/child branch tree; Enter resumes one", "types": "./types/index.d.ts" }
