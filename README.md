@@ -6,6 +6,8 @@ Mods for Claude Code.
 
 Adds `/list-branch`: a pane that shows the current project's sessions as a tree, with each branch (made with `/branch` or `--fork-session`) under the session it came from. The session you are in is marked `●`.
 
+![/list-branch pane showing a session with nested branches](claude-branch-list/docs/list-branch.png)
+
 | Key | Does |
 |---|---|
 | ↑↓ / Enter | Move, then resume that session |
